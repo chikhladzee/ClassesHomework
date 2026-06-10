@@ -1,0 +1,14 @@
+/home/amiko/Desktop/ClassesHomework/bin/Debug/net10.0/ClassesHomework
+/home/amiko/Desktop/ClassesHomework/bin/Debug/net10.0/ClassesHomework.deps.json
+/home/amiko/Desktop/ClassesHomework/bin/Debug/net10.0/ClassesHomework.runtimeconfig.json
+/home/amiko/Desktop/ClassesHomework/bin/Debug/net10.0/ClassesHomework.dll
+/home/amiko/Desktop/ClassesHomework/bin/Debug/net10.0/ClassesHomework.pdb
+/home/amiko/Desktop/ClassesHomework/obj/Debug/net10.0/ClassesHomework.GeneratedMSBuildEditorConfig.editorconfig
+/home/amiko/Desktop/ClassesHomework/obj/Debug/net10.0/ClassesHomework.AssemblyInfoInputs.cache
+/home/amiko/Desktop/ClassesHomework/obj/Debug/net10.0/ClassesHomework.AssemblyInfo.cs
+/home/amiko/Desktop/ClassesHomework/obj/Debug/net10.0/ClassesHomework.csproj.CoreCompileInputs.cache
+/home/amiko/Desktop/ClassesHomework/obj/Debug/net10.0/ClassesHomework.dll
+/home/amiko/Desktop/ClassesHomework/obj/Debug/net10.0/refint/ClassesHomework.dll
+/home/amiko/Desktop/ClassesHomework/obj/Debug/net10.0/ClassesHomework.pdb
+/home/amiko/Desktop/ClassesHomework/obj/Debug/net10.0/ClassesHomework.genruntimeconfig.cache
+/home/amiko/Desktop/ClassesHomework/obj/Debug/net10.0/ref/ClassesHomework.dll
